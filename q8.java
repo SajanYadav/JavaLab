@@ -60,6 +60,6 @@ public class q8 {
             System.out.println("No");
         }
 
-        sc.close();
+    
     }
 }
