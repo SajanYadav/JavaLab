@@ -1,4 +1,4 @@
-class Solution {
+class s1 {
     public String reverse(String s) {
         // code here
         Stack <Character>st =new Stack<>();
